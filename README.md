@@ -40,9 +40,6 @@ remove those tokens' embeddings, or move their times. Numbers 1–4 match the fi
 
 <!--![One result per finding](figures/fig2_results.png)-->
 
-All results come from one checkpoint and test-time manipulations; see the limitations in
-the paper ([main.tex](main.tex)).
-
 ## Repository layout
 
 | Path | Content |
