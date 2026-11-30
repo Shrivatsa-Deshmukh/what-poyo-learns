@@ -38,7 +38,7 @@ remove those tokens' embeddings, or move their times. Numbers 1–4 match the fi
    within 50 ms < 0.005 R². Performance breaks down only at 100–333 ms bins, and a binned linear
    decoder shows the same breakdown. 
 
-![One result per finding](figures/fig2_results.png)
+<!--![One result per finding](figures/fig2_results.png)-->
 
 All results come from one checkpoint and test-time manipulations; see the limitations in
 the paper ([main.tex](main.tex)).
